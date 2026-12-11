@@ -44,7 +44,13 @@ focp-portfolio/
 - **Your Repository Name:** `focp-portfolio-<student-id>` (lowercase kebab-case, e.g., `focp-portfolio-c1234567`)
 - **Files & Folders:** Use lowercase letters, numbers, hyphens (`-`), or underscores (`_`) — **no spaces** (e.g., `week_03_exercises.ipynb`, `grade_calculator.py`).
 - **Branches (when practicing):** `week-03/exercises`, `feature/project-menu`, `docs/update-logbook`.
-- **Commits:** Write short, clear messages describing what changed (e.g., `Add week 4 loop exercises`).
+- **Commits (Semantic Commits):** Use semantic commit prefixes so your commit history is clear and professional:
+  - `feat:` new weekly notebook or project feature (e.g., `feat(week-03): add hello world exercises`)
+  - `docs:` updates to `README.md`, `log/logbook.md`, or comments (e.g., `docs(log): update week 4 reflection`)
+  - `fix:` bug fixes in code or notebooks (e.g., `fix(project): handle empty user input`)
+  - `refactor:` improving code structure, naming, or functions
+  - `chore:` repository setup or housekeeping
+- **Final Submission Commit:** Per University guidelines, your final commit message **must** be `"Final Commit"`.
 
 ---
 
@@ -67,5 +73,5 @@ focp-portfolio/
 - [ ] Project code is tested, commented, and saved inside [`project/`](project/README.md).
 - [ ] [`log/logbook.md`](log/logbook.md) is complete with sections, links, and checked spelling.
 - [ ] This `README.md` is updated with your details and project summary.
-- [ ] Final commit made on GitHub (note: the brief mentions `"Final Commit"` on p.2 and `"Last Commit"` on p.3 — check MyBeckett for any final announcement).
+- [ ] Final commit made on GitHub with the exact commit message `"Final Commit"` (standard University guideline).
 - [ ] **Blank submission** completed on **MyBeckett** before the deadline.
